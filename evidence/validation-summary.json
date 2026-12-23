@@ -729,5 +729,13 @@
       "final_enabled": true,
       "performance_benefit_measured": false
     }
+  },
+  "wuwa_analysis": {
+    "scope": "read-only static compatibility",
+    "network_rules_found": 18,
+    "game_running": false,
+    "runtime_verified": false,
+    "game_files_modified": false,
+    "evidence": "wuwa-inspection.json"
   }
 }

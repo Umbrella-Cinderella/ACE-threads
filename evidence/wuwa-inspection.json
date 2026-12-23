@@ -1,0 +1,69 @@
+{
+  "game": "wuwa",
+  "analysis": "read-only static compatibility",
+  "observed_utc": "2026-12-23T09:47:57.362939+00:00",
+  "ace": {
+    "file_name": "ACE-Base64.dll",
+    "file_bytes": 69736768,
+    "image_bytes": 72155136,
+    "machine": "AMD64 PE32+",
+    "sha256": "ce8fd7296fd8416a848bf0d08dfc6ea3c3176333c004cd95bc1172eb9dde32d5",
+    "network_rules_found": 18,
+    "network_rules": [
+      "connect",
+      "recv",
+      "recvfrom",
+      "select",
+      "send",
+      "sendto",
+      "socket",
+      "getaddrinfo",
+      "WinHttpOpen",
+      "WinHttpConnect",
+      "WinHttpOpenRequest",
+      "WinHttpSendRequest",
+      "WinHttpReceiveResponse",
+      "WinHttpReadData",
+      "WinHttpQueryHeaders",
+      "WinHttpCloseHandle",
+      "WinHttpSetTimeouts",
+      "WinHttpCheckPlatform"
+    ],
+    "descriptors": [
+      {
+        "dll": "ws2_32.dll",
+        "original_name_table_present": true,
+        "iat_aligned": true
+      },
+      {
+        "dll": "winhttp.dll",
+        "original_name_table_present": true,
+        "iat_aligned": true
+      }
+    ],
+    "winsock_ordinal_imports": 28
+  },
+  "loader": {
+    "proxy_file": "d3dcompiler_47.dll",
+    "proxy_sha256": "cdb62f3063b070edd93aa69bd98062ddfb348fe273747b8f162260c9a8b1ecdf",
+    "native_entry": "WUP_PluginV1",
+    "native_abi": 1,
+    "path_encoding": "UTF-16",
+    "proxy_control_exports": [
+      "WUP_CancelPlugin",
+      "WUP_HostState",
+      "WUP_PluginCount",
+      "WUP_QueryPluginStatus"
+    ],
+    "companion_required_by_current_WML": true,
+    "manager_control": "schema=1, enabled, request in control.json",
+    "manager_has_ace_specific_status": false
+  },
+  "game_running": false,
+  "thread_scan_verified": false,
+  "thread_count": null,
+  "network_redirect_verified": false,
+  "restoration_verified": false,
+  "performance_benefit_measured": false,
+  "game_files_modified": false
+}
