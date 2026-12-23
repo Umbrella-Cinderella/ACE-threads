@@ -2,6 +2,7 @@
 
 ACE 模块开发经验与验证记录，涵盖白银之城 SPML、终末地 ZML、线程挂起 / 恢复、网络导入改写、控制面板及启动器更新修复。
 
+- [三个游戏的版本与下载](docs/RELEASES.zh-CN.md)
 - [完整开发经验](docs/DEVELOPMENT.zh-CN.md)
 - [白银之城 0.3.0 适配经验](docs/SILVERPALACE.zh-CN.md)
 - [鸣潮静态适配分析](docs/WUWA-ANALYSIS.zh-CN.md)

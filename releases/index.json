@@ -1,0 +1,207 @@
+{
+  "schema": 1,
+  "releases": [
+    {
+      "tag": "endfield-v0.2.0",
+      "name": "终末地 ACE 线程与网络开关 0.2.0",
+      "game": "endfield",
+      "version": "0.2.0",
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "size": 508,
+          "sha256": "956d4e29c92d5484387d8465836e2ec450d1ab4623f91b6bb27ddd96c8c09c8e"
+        },
+        {
+          "name": "control.ps1",
+          "size": 9406,
+          "sha256": "46c6d39080e0bf25faebe88e345dc7516d0790a56114525fd1f8d9f38706b44a"
+        },
+        {
+          "name": "DEVELOPMENT.zh-CN.md",
+          "size": 12635,
+          "sha256": "9c2af26017ed000231c61f3c24c371b2fce051962f24d5cf3f9da0b9a5076237"
+        },
+        {
+          "name": "EndfieldAceThreads.dll",
+          "size": 318976,
+          "sha256": "ffc6f3220b013150eef893da9888876a0460cbf6d846be2d62cc37c6a54bc154"
+        },
+        {
+          "name": "mod.ini",
+          "size": 321,
+          "sha256": "09dc4e90502e756365df7e0d6b206658186f948a1341f53f7ea050b9c9398560"
+        },
+        {
+          "name": "Open-Control-Panel.vbs",
+          "size": 279,
+          "sha256": "eec3c22b756048da1efabc347bff6e4e30d2094dbf0102c9c5471ab09aa397b0"
+        },
+        {
+          "name": "panel.ps1",
+          "size": 5797,
+          "sha256": "1441bb42d72fbc2edb8ac265bbc1ef151d73a072bdb85c41501219cbf4155d43"
+        },
+        {
+          "name": "README.md",
+          "size": 2077,
+          "sha256": "cbad0de613d61b35135cace7787a3f670a42a59ff2409ae9e4925d2b7af01322"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 808,
+          "sha256": "7b80445d1792dd636c3b15d05955ad7e28e39aeaa7eb3b7172844f302c45bdfe"
+        },
+        {
+          "name": "stop.ps1",
+          "size": 427,
+          "sha256": "2da2f5bf2455c765abb4b641430cb90daf1d85286d0c8bed2028fe1fa66982a9"
+        },
+        {
+          "name": "VALIDATION.json",
+          "size": 7710,
+          "sha256": "28ec0dcf6b46af69df6b48f7470813071eb530dd287f7fcbb39f91ae4c0484b4"
+        }
+      ],
+      "url": "https://github.com/horizon8964/ACE-threads/releases/tag/endfield-v0.2.0"
+    },
+    {
+      "tag": "silverpalace-v0.3.0",
+      "name": "白银之城 ACE 线程与网络开关 0.3.0",
+      "game": "silverpalace",
+      "version": "0.3.0",
+      "assets": [
+        {
+          "name": "9998-org.silverpalace.ace.threads.ini",
+          "size": 256,
+          "sha256": "6cb9a49418060b4665a3ed3da30ccbe077259210e9d8ac3c1d7fd663ba13d670"
+        },
+        {
+          "name": "AceThreadSuspension.dll",
+          "size": 318464,
+          "sha256": "fd33e65a4be4210273d67a5ed1c649d26679c1f721386b8cfbd44627d400d990"
+        },
+        {
+          "name": "BUILD-INFO.json",
+          "size": 528,
+          "sha256": "324dce785c95f50cc9effec18594828f8986425bbf8de787e284d23e1ac32b96"
+        },
+        {
+          "name": "control.ps1",
+          "size": 9703,
+          "sha256": "5045708ec4672682485636ccf3f52734b2b94997a8957ce3b5116c1dc54a2dc5"
+        },
+        {
+          "name": "DEVELOPMENT.zh-CN.md",
+          "size": 10315,
+          "sha256": "bb0b606e53cd4172e58393f70cf7b3c338768a222b49d7321f81b4dcedd3bc7f"
+        },
+        {
+          "name": "mod.ini",
+          "size": 338,
+          "sha256": "c93be82d889cf417100df2bf6bc9b7706829b8e231cf0908bc13f4ed29876939"
+        },
+        {
+          "name": "Open-Control-Panel.vbs",
+          "size": 279,
+          "sha256": "eec3c22b756048da1efabc347bff6e4e30d2094dbf0102c9c5471ab09aa397b0"
+        },
+        {
+          "name": "panel.ps1",
+          "size": 5565,
+          "sha256": "00a83c9118982a7e494408e95993ac21cf5b06b54a47c51619e870a267df98f5"
+        },
+        {
+          "name": "README.md",
+          "size": 2113,
+          "sha256": "559055534f93e9553e5dfe0f68baa55bf4b5eb556e1a577e480edc7834334f7f"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 913,
+          "sha256": "bda1c5f1cb347a057071906e306208ae1169c54fa85f0d0a84b27b83050400de"
+        },
+        {
+          "name": "stop.ps1",
+          "size": 427,
+          "sha256": "2da2f5bf2455c765abb4b641430cb90daf1d85286d0c8bed2028fe1fa66982a9"
+        },
+        {
+          "name": "VALIDATION.json",
+          "size": 7659,
+          "sha256": "81a75d2bc016b17f4740932ac33acaa0da0469427fbb17ec1599e23892b5409e"
+        }
+      ],
+      "url": "https://github.com/horizon8964/ACE-threads/releases/tag/silverpalace-v0.3.0"
+    },
+    {
+      "tag": "wuwa-v0.1.0",
+      "name": "鸣潮 ACE 线程与网络开关 0.1.0",
+      "game": "wuwa",
+      "version": "0.1.0",
+      "assets": [
+        {
+          "name": "BUILD-INFO.json",
+          "size": 526,
+          "sha256": "0689c19b59928a43dcc64ab4afd17f6e3500d589536340fd876139b625b47ad0"
+        },
+        {
+          "name": "control.ps1",
+          "size": 9570,
+          "sha256": "540cab3c857cc9fd2f49a77170e9fbd763f89211a1766726f82fe58ccd91f522"
+        },
+        {
+          "name": "DEVELOPMENT.zh-CN.md",
+          "size": 12174,
+          "sha256": "c9cb2408fb9ab24d63b42bf0135228cc9f54909e52dc0004d554d7eb5cd81dbf"
+        },
+        {
+          "name": "mod.ini",
+          "size": 239,
+          "sha256": "8a5d8c9e6d2c586630841c8e7660f6bab14072528220523ce204d486957ffea7"
+        },
+        {
+          "name": "Open-Control-Panel.vbs",
+          "size": 279,
+          "sha256": "eec3c22b756048da1efabc347bff6e4e30d2094dbf0102c9c5471ab09aa397b0"
+        },
+        {
+          "name": "panel.ps1",
+          "size": 5726,
+          "sha256": "b2d418e5f3f4a9f03331e83e3e0b20bebcf0c89b2e169f9d45c756e878e14c8b"
+        },
+        {
+          "name": "README.md",
+          "size": 2358,
+          "sha256": "cc53cbf56f2a6059f303488573c7f62b0a42d9e5e10ce244fb723f71e587afcb"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 888,
+          "sha256": "e77347ae70a8d1c662eedf9f3cb1fe97c0863f2e0ab9eed8dc51def9cd3a39e8"
+        },
+        {
+          "name": "stop.ps1",
+          "size": 427,
+          "sha256": "2da2f5bf2455c765abb4b641430cb90daf1d85286d0c8bed2028fe1fa66982a9"
+        },
+        {
+          "name": "VALIDATION.json",
+          "size": 9153,
+          "sha256": "16477d9937aaf728f00e792fb14a71fdd1a53389fad00498b3fd4f6ef1491a31"
+        },
+        {
+          "name": "WuwaAceThreads.dll",
+          "size": 327168,
+          "sha256": "33d2a728721d29b8f5489dbe0a90fcc51f359b9a57ea5bbe4a87eeacff9de58b"
+        },
+        {
+          "name": "WuwaModLoader.exe",
+          "size": 74240,
+          "sha256": "104f58640a9f40d915949d763a2b1cfdd7d26952cc81b9bdd8f9736202e8ad68"
+        }
+      ],
+      "url": "https://github.com/horizon8964/ACE-threads/releases/tag/wuwa-v0.1.0"
+    }
+  ]
+}
