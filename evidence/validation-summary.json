@@ -376,5 +376,358 @@
     ],
     "final_enabled": true,
     "performance_benefit_measured": false
+  },
+  "current_silverpalace": {
+    "version": "0.3.0",
+    "passed": true,
+    "real_game": false,
+    "observed_utc": "2026-12-23T09:37:49.802106+00:00",
+    "checks": [
+      {
+        "test": "installed-SPML-export-and-plugin-ABI",
+        "exit": 0
+      },
+      {
+        "test": "normal",
+        "exit": 0
+      },
+      {
+        "test": "late",
+        "exit": 0
+      },
+      {
+        "test": "cancel-wait",
+        "exit": 0
+      },
+      {
+        "test": "race",
+        "exit": 0
+      },
+      {
+        "test": "file-stop",
+        "exit": 0
+      },
+      {
+        "test": "repeated",
+        "exit": 0
+      },
+      {
+        "test": "initial-off",
+        "exit": 0
+      },
+      {
+        "test": "network",
+        "exit": 0
+      },
+      {
+        "test": "initial-network-off",
+        "exit": 0
+      },
+      {
+        "test": "production",
+        "exit": 0
+      },
+      {
+        "test": "missing",
+        "exit": 0
+      },
+      {
+        "test": "network-named-imports",
+        "exit": 0
+      },
+      {
+        "test": "network-ordinal-imports",
+        "exit": 0
+      },
+      {
+        "test": "actual-ACE-import-metadata",
+        "exit": 0
+      },
+      {
+        "test": "UTF16-SPML-state-path",
+        "exit": 0
+      },
+      {
+        "test": "controller-status",
+        "exit": 0
+      },
+      {
+        "test": "controller-off",
+        "exit": 0
+      },
+      {
+        "test": "controller-on",
+        "exit": 0
+      },
+      {
+        "test": "controller-on",
+        "exit": 0
+      },
+      {
+        "test": "controller-toggle",
+        "exit": 0
+      },
+      {
+        "test": "controller-native-counts",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-status",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-network-off",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-off",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-network-on",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-on",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-network-toggle",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-network-toggle",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-all-off",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-all-on",
+        "exit": 0
+      },
+      {
+        "test": "network-controller-all-on",
+        "exit": 0
+      },
+      {
+        "test": "panel-smoke",
+        "exit": 0
+      },
+      {
+        "test": "stop-helper-restores-both",
+        "exit": 0
+      },
+      {
+        "test": "actual-SPML-manifest",
+        "exit": 0
+      },
+      {
+        "test": "production-native-host",
+        "exit": 0
+      }
+    ],
+    "binary_sha256": "fd33e65a4be4210273d67a5ed1c649d26679c1f721386b8cfbd44627d400d990",
+    "live": {
+      "version": "0.3.0",
+      "verified": true,
+      "real_game": true,
+      "observed_utc": "2026-12-23T09:41:13.5173179Z",
+      "network_evidence": "Fresh in-process IAT pointer reads, individual entries compared with saved originals/replacements",
+      "thread_evidence": "Independent OS suspend-count queries with thread identity verification",
+      "steps": [
+        {
+          "action": "before",
+          "thread_state": 2,
+          "thread_owned": 24,
+          "system_suspended": 24,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 24
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 0,
+          "preference_saved": true
+        },
+        {
+          "action": "network-off",
+          "thread_state": 2,
+          "thread_owned": 24,
+          "system_suspended": 24,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 24
+            }
+          ],
+          "network_state": 4,
+          "network_redirected": 0,
+          "network_restored": 18,
+          "network_owned": 0,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 0,
+          "preference_saved": true
+        },
+        {
+          "action": "network-on",
+          "thread_state": 2,
+          "thread_owned": 24,
+          "system_suspended": 24,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 24
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 0,
+          "preference_saved": true
+        },
+        {
+          "action": "thread-off",
+          "thread_state": 4,
+          "thread_owned": 0,
+          "system_suspended": 0,
+          "system_running": 23,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 0,
+              "threads": 23
+            },
+            {
+              "suspend_count": -2,
+              "threads": 1
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 1001,
+          "preference_saved": true
+        },
+        {
+          "action": "thread-on",
+          "thread_state": 2,
+          "thread_owned": 23,
+          "system_suspended": 23,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 23
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 2994,
+          "preference_saved": true
+        },
+        {
+          "action": "all-off",
+          "thread_state": 4,
+          "thread_owned": 0,
+          "system_suspended": 0,
+          "system_running": 23,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 0,
+              "threads": 23
+            }
+          ],
+          "network_state": 4,
+          "network_redirected": 0,
+          "network_restored": 18,
+          "network_owned": 0,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 2994,
+          "preference_saved": true
+        },
+        {
+          "action": "all-on",
+          "thread_state": 2,
+          "thread_owned": 23,
+          "system_suspended": 23,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 23
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 2994,
+          "preference_saved": true
+        },
+        {
+          "action": "final",
+          "thread_state": 2,
+          "thread_owned": 23,
+          "system_suspended": 23,
+          "system_running": 0,
+          "system_unknown": 0,
+          "counts": [
+            {
+              "suspend_count": 1,
+              "threads": 23
+            }
+          ],
+          "network_state": 2,
+          "network_redirected": 18,
+          "network_restored": 0,
+          "network_owned": 18,
+          "network_conflicts": 0,
+          "network_unreadable": 0,
+          "dirty_protections": 0,
+          "blocked_calls": 2994,
+          "preference_saved": true
+        }
+      ],
+      "final_enabled": true,
+      "performance_benefit_measured": false
+    }
   }
 }
