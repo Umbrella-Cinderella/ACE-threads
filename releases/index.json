@@ -201,7 +201,10 @@
           "sha256": "104f58640a9f40d915949d763a2b1cfdd7d26952cc81b9bdd8f9736202e8ad68"
         }
       ],
-      "url": "https://github.com/horizon8964/ACE-threads/releases/tag/wuwa-v0.1.0"
+      "url": "https://github.com/horizon8964/ACE-threads/releases/tag/wuwa-v0.1.0",
+      "status": "known-online-disconnect-under-investigation",
+      "prerelease": true,
+      "long_session_stability_verified": false
     }
   ]
 }

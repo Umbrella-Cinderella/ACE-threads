@@ -409,5 +409,26 @@
     "manager_evidence": "Real WML Store.SetEnabled requests, matching manager request acknowledgements and panel disable enforcement",
     "final_enabled": true,
     "performance_benefit_measured": false
-  }
+  },
+  "known_online_disconnect_issue": {
+    "version": "0.1.0",
+    "game": "wuwa",
+    "iats_match_actual_ACE_import_RVAs": true,
+    "iat_slots_checked": 18,
+    "all_tracked_thread_starts_within_ACE_image": true,
+    "tracked_threads": 40,
+    "query_failed": 0,
+    "suspend_failed": 0,
+    "non_unit_owned_suspend_counts": 0,
+    "net_conflicts": 0,
+    "net_dirty_protections": 0,
+    "reported_trigger": "Sudden disconnection after a period of ordinary gameplay; not immediately on activity entry",
+    "causation_confirmed": false,
+    "most_likely_area": "Required ACE execution or communication interrupted, leading to deferred online/session validation failure",
+    "confirmed_server_reason_code": null,
+    "client_log_text_reason_available": false,
+    "no_matching_network_events_in_reviewed_1825_183230_window": true
+  },
+  "long_session_stability_verified": false,
+  "live_validation_scope": "Short functional toggle/restoration verification; does not establish sustained online compatibility"
 }
