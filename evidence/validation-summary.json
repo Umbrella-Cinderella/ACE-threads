@@ -739,10 +739,10 @@
     "evidence": "wuwa-inspection.json"
   },
   "current_wuwa": {
-    "version": "0.1.0",
+    "version": "0.2.0",
     "passed": true,
     "real_game": false,
-    "observed_utc": "2026-12-23T09:59:02.496109+00:00",
+    "observed_utc": "2026-12-24T10:49:35.212524+00:00",
     "checks": [
       {
         "test": "installed-WUP-export-and-plugin-ABI",
@@ -899,11 +899,27 @@
       {
         "test": "real-WML-and-WUP-integration",
         "exit": 0
+      },
+      {
+        "test": "granular-native-controller",
+        "exit": 0
+      },
+      {
+        "test": "granular-grid-checkbox-events",
+        "exit": 0
+      },
+      {
+        "test": "partial-selection-process-restart",
+        "exit": 0
       }
     ],
-    "binary_sha256": "33d2a728721d29b8f5489dbe0a90fcc51f359b9a57ea5bbe4a87eeacff9de58b",
-    "manager_sha256": "104f58640a9f40d915949d763a2b1cfdd7d26952cc81b9bdd8f9736202e8ad68",
+    "binary_sha256": "7064e483e47420e12a03b3e6b91bb799ebd0be9ff3e681fbbcd938b36161285b",
+    "manager_sha256": "99e55c58312263d7aaeff194ac9a5f5deb7e83f1ec8fc6704da9355cbcc0b359",
     "live": {
+      "verified": false,
+      "status": "Awaiting game startup"
+    },
+    "earlier_live_validation": {
       "version": "0.1.0",
       "verified": true,
       "real_game": true,
